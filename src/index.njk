@@ -11,27 +11,15 @@
     <p id="mottocaption" >A small studio making software.</p>
 
     <div class="div_people_box">
-        <div class="div_people_box_member">
-            <div class="div_people_box_member_header">
-                Eli Tessier
-                <br>
-                @MysticTortoise
-            </div>
-            <div class="div_people_box_member_image_wrap">
-                <img class="div_people_box_member_image" src="images/eli.png">
-            </div>
-        </div>
+        {% renderTemplate "webc" %}
+            <index-people-box name='Kevin "Eli" Tessier' username="MysticTortoise" idname="kevin"></index-people-box>
+        {% endrenderTemplate %}
 
-        <div class="div_people_box_member">
-            <div class="div_people_box_member_header">
-                Flynn Powers
-                <br>
-                @Mewmie
-            </div>
-            <div class="div_people_box_member_image_wrap">
-                <img class="div_people_box_member_image" src="images/flynn.png">
-            </div>
-        </div>
+        {% renderTemplate "webc" %}
+            <index-people-box name="Flynn Powers" username="Mewmie" idname="flynn"></index-people-box>
+        {% endrenderTemplate %}
+
+        
     </div>
 </div>
 {% endblock %}

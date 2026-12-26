@@ -1,0 +1,12 @@
+<div class="div_people_box_member">
+    <div class="div_people_box_member_header">
+        <template @text="name" webc:nokeep></template>
+        <br>
+        <template @text="`@${username}`" webc:nokeep></template>
+    </div>
+    <div class="div_people_box_member_image_wrap">
+        <a :href="`us/${idname}`">
+            <img class="div_people_box_member_image" :src="`images/${idname}.png`" :alt="name" :aria-label="name">
+        </a>
+    </div>
+</div>

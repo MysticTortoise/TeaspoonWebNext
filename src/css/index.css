@@ -111,11 +111,17 @@ nav a:hover {
     box-sizing: border-box;
 }
 
-.div_people_box_member_image {
-    --image_size: 20rem;
+.div_people_box_member_image_wrap a{
+     --image_size: 20rem;
 
     aspect-ratio: 1;
     min-width: 0;
     max-width: var(--image_size);
     border-radius: var(--img_border_radius);
+    overflow: clip;
+}
+
+.div_people_box_member_image {
+    width: 100%;
+    display: block;
 }

@@ -1,5 +1,8 @@
 import fs from "node:fs";
 
+import { EleventyRenderPlugin } from "@11ty/eleventy";
+import pluginWebc from "@11ty/eleventy-plugin-webc";
+
 export default function (eleventyConfig) {
 	// Output directory: _site
 
@@ -9,12 +12,10 @@ export default function (eleventyConfig) {
 	eleventyConfig.addPassthroughCopy("images");
     eleventyConfig.addPassthroughCopy("fonts");
 
-	// Copy any .jpg file to `_site`, via Glob pattern
-	// Keeps the same directory structure.
-	//eleventyConfig.addPassthroughCopy("**/*.jpg");
-
-
-    //eleventyConfig.addGlobalData("layout", "base.njk")
+	eleventyConfig.addPlugin(EleventyRenderPlugin);
+	eleventyConfig.addPlugin(pluginWebc, {
+		components: "_includes/**/*.webc"
+	})
 
 	/* CODE SUGGESTED BY AI, MODIFIED BY M.T. | MODEL USED: Google AI Overview */
 
