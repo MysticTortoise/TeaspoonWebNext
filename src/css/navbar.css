@@ -13,10 +13,11 @@ body {
     position: fixed;
     background-color: var(--color-fill-dark);
     top: 0;
-    left: 0;
-    right: 0;
+    width: 100vw;
 
     padding: 1rem 0;
+
+    --text-decline-padding: 0.75rem;
 }
 
 #navbar::before {
@@ -50,7 +51,7 @@ body {
     align-items: center;
 }
 
-#navbar  #navbar-left{
+#navbar-left{
     display: flex;
     align-items: center;
 }
@@ -75,10 +76,16 @@ body {
     list-style-type: none;
     margin: 0;
     padding: 0;
-    padding-top: 0.75rem;
+    padding-top: var(--text-decline-padding);
+    
 }
 
 #navbar-left ul > li {
     display: inline-block;
     margin-left: 1.25rem;
+}
+
+#navbar-right {
+    margin-right: calc(var(--social-icon-sizes));
+    padding-top: var(--text-decline-padding);
 }

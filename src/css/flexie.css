@@ -2,18 +2,19 @@
 
 
 :root{
-    --desktop-normal-width: 1200px;
+    --desktop-normal-width: 1280px;
 }
 
 body {
-    --page-content-width: 100%;
+    --page-content-width-base: calc(90vw);
+    --page-content-width: var(--page-content-width-base);
 }
 
 /* web desktop (1280p, 1920p, etc.) */
-@media only screen and (min-width: 1200px)
+@media only screen and (min-width: 1280px)
 {
     body { 
-        --page-content-width: var(--desktop-normal-width)
+        --page-content-width: min(var(--desktop-normal-width), var(--page-content-width-base))
     }
 }
 
