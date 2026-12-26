@@ -13,13 +13,31 @@
     <div class="div_people_box">
         {% renderTemplate "webc" %}
             <index-people-box name='Kevin "Eli" Tessier' username="MysticTortoise" idname="kevin"></index-people-box>
-        {% endrenderTemplate %}
-
-        {% renderTemplate "webc" %}
             <index-people-box name="Flynn Powers" username="Mewmie" idname="flynn"></index-people-box>
         {% endrenderTemplate %}
-
-        
     </div>
 </div>
+
+<h1>About Us</h1>
+<p class="page-content-width" id="about-us-p">
+    Teaspoon Studios is an independent duo of game developers and software engineers making things. 
+    We have a focus on porting applications and crafting our own tools.
+    <br>
+    <br>
+    Sometimes we work as a team to publish something, and sometimes we work independently on offshoot projects.
+    We love to create, and we're always brewing something!
+</p>
+
+<h1>Our Products</h1>
+<div class="page-content-width">
+    {% renderTemplate "webc" %}
+            <index-game-box name="TeaPacket" idname="teapacket">
+                Teaspoon Studio's premier product. A modular multiplatform API for creating software, with a focus on portability, expandability, and simplicity, in that order. Served in C and C++ flavours.
+            </index-game-box>
+            <index-game-box name="Five Nights at Freddy's: Wii U" idname="fnafwiiu">
+                An unofficial, ground-up recreation of the first two Five Nights at Freddy's games with additional features, ported and designed to take advantage of the Wii U's features.
+            </index-game-box>
+    {% endrenderTemplate %}
+</div>
+
 {% endblock %}

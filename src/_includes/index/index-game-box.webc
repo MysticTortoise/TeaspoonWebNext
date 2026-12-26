@@ -1,0 +1,7 @@
+<div :class="`div-game-box-member ${extraclasses}`">
+    <img :src="`images/thumb/${idname}.webp`">
+    <div>
+        <h2 @text="name"></h2>
+        <p><slot></slot></p>
+    </div>
+</div>

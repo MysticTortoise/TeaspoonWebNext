@@ -12,6 +12,8 @@ body {
     --color-fill-grad: #36164e;
     --color-fill-dark: #160A1F;
 
+    --color-fill-dark-overlay: color-mix(in srgb, var(--color-fill-dark) 70%, transparent);
+
     color: var(--color-accent);
     font-family: font-main-site;
 
