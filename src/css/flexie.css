@@ -1,0 +1,24 @@
+/* TODO: More styles */
+
+
+:root{
+    --desktop-normal-width: 1200px;
+}
+
+body {
+    --page-content-width: 100%;
+}
+
+/* web desktop (1280p, 1920p, etc.) */
+@media only screen and (min-width: 1200px)
+{
+    body { 
+        --page-content-width: var(--desktop-normal-width)
+    }
+}
+
+
+.page-content-width {
+    width: var(--page-content-width);
+    margin: auto;
+}

@@ -1,3 +1,5 @@
+import fs from "node:fs";
+
 export default function (eleventyConfig) {
 	// Output directory: _site
 
@@ -13,4 +15,13 @@ export default function (eleventyConfig) {
 
 
     //eleventyConfig.addGlobalData("layout", "base.njk")
+
+	/* CODE SUGGESTED BY AI, MODIFIED BY M.T. | MODEL USED: Google AI Overview */
+
+	eleventyConfig.addShortcode("svgcontent", function (filePath) {
+    	return fs.readFileSync("./images/" + filePath, "utf8");
+ 	});
+
+	/* END OF CODE ASSISTED BY AI */
 };
+

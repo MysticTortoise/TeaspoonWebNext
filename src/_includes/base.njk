@@ -9,12 +9,21 @@
   {% endblock %}
 
   <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/flexie.css">
   <link rel="stylesheet" href="css/navbar.css">
+  <link rel="stylesheet" href="css/footer.css">
+
+  <script src="https://kit.fontawesome.com/2454aa603f.js" crossorigin="anonymous"></script>
 
 </head>
 <body>
     {% include 'navbar.njk' %}
-    {% block content %}
-    {% endblock %}
+    <div id="bodybg">
+      <div id="bodycontent" class="page-content-width">
+        {% block content %}
+        {% endblock %}
+      </div>
+    </div>
+    {% include 'footer.njk' %}
 </body>
 </html>

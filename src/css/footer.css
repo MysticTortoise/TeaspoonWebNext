@@ -1,0 +1,27 @@
+#footer {
+
+    background-color: var(--color-fill-dark);
+    width: 100%;
+
+    padding: 1rem 0 ;
+    font-size: 1.5rem;
+}
+
+#footer > div{
+    display: flex;
+    justify-content:space-between;
+    align-items: center; /**/
+}
+
+#footer #footer-privacy{
+    margin-left: auto;
+}
+
+#footer .socials-list {
+    margin: 0 auto;
+}
+
+#bodybg{
+    padding-bottom: 3rem;
+}
+
