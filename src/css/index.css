@@ -126,17 +126,6 @@ nav a:hover {
     display: block;
 }
 
-h1 {
-    width: 100vw;
-    box-sizing: border-box;
-
-    text-align: center;
-    font-size: 5rem;
-
-    background-color: var(--color-fill-dark-overlay);
-    padding: 2rem;
-}
-
 
 #about-us-p {
     font-size: 1.5rem;

@@ -2,7 +2,13 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>{{ title or "Teaspoon Studios" }}</title>
+  <title>
+    {% if pagetitle %}
+      {{ pagetitle + " - Teaspoon Studios"}}
+    {% else %}
+      Teaspoon Studios
+    {% endif %}
+  </title>
 
   {% block header %}
 
@@ -12,6 +18,7 @@
   <link rel="stylesheet" href="/css/flexie.css">
   <link rel="stylesheet" href="/css/navbar.css">
   <link rel="stylesheet" href="/css/footer.css">
+  <link rel="stylesheet" href="/css/legals.css">
 
   <script src="https://kit.fontawesome.com/2454aa603f.js" crossorigin="anonymous"></script>
 

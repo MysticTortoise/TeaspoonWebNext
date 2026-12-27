@@ -1,0 +1,20 @@
+/* Brand guidelines frustrate me. Let me color my website to look nice, you obsessive pricks. */
+
+.logo-btn-legal-white{
+    color: white !important;
+    transition-duration: var(--link-transition-duration);
+}
+
+.logo-btn-legal-white:hover{
+    color: white !important;
+    opacity: 70%;
+}
+
+.grad-button .logo-legal{
+    color: black !important;
+    transition-duration: var(--link-transition-duration);
+}
+
+.grad-button:hover .logo-legal{
+    color: white !important;
+}

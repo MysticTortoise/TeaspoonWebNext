@@ -1,0 +1,77 @@
+.works-entry-member{
+    --game-box-corner-rad: 3rem;
+
+    background-color: var(--color-fill-dark-overlay);
+    padding: 2rem;
+    margin: 1rem;
+    border-radius: var(--game-box-corner-rad);
+
+    display: flex;
+    gap: 3rem;
+}
+
+@media only screen and (min-width: 65rem){
+    .works-entry-member > img {
+        height: 17rem;
+    }
+}
+
+@media only screen and (max-width: 65rem){
+    .works-entry-member > img {
+        width: 100%;
+    }
+
+    .works-entry-member {
+        flex-direction: column;
+    }
+}
+
+.works-entry-member > img{
+    aspect-ratio: calc(16.0/9.0);
+    border-radius: var(--game-box-corner-rad);
+}
+
+.works-entry-member > div{
+    flex: 1;
+}
+
+.works-entry-member h2 {
+    font-size: 2.5rem;
+    margin: 0;
+    border-bottom: 2px solid var(--color-accent);
+}
+
+.works-entry-member h3 {
+    font-size: 2rem;
+    margin: 0rem;
+
+    border-bottom: 1px solid var(--color-accent);
+}
+
+.works-entry-member ul {
+    font-size: 1.5rem;
+}
+
+.works-entry-member > div{
+    font-size: 1.5rem;
+}
+.works-entry-member .works-desc{
+}
+
+.works-entry-member.inverse {
+    flex-direction: row-reverse;
+    text-align: right;
+}
+
+.works-entry-member .work-info{
+    text-align: left;
+    font-size: 1.25rem;
+    margin-top: 0.5rem;
+}
+
+
+.works-entry-member svg{
+    width: 2rem;
+    height: auto;
+    vertical-align: center;
+}

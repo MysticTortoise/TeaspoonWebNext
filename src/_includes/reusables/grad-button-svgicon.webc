@@ -1,0 +1,6 @@
+    <grad-button :url="url">
+        <template @raw="svgcontent(icon)" webc:nokeep></template>
+        <div>
+            <slot></slot>
+        </div>
+    </grad-button>

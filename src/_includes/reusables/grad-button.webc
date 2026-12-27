@@ -1,0 +1,5 @@
+    <div class="grad-button">
+        <a :href="url">
+            <slot></slot>
+        </a>
+    </div>

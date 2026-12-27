@@ -1,0 +1,99 @@
+---
+pagetitle: Works
+---
+
+{% extends "base.njk" %}
+
+{% block header %}
+<link rel="stylesheet" href="/css/works.css">
+{% endblock %}
+
+{% block content %}
+<h1>Our Works</h1>
+<p class="page-content-width" style="text-align: center; font-size: 2rem;">Here's what we do as a team.</p>
+
+
+
+<div class="page-content-width">
+    {% renderTemplate "webc" %}
+            <works-project-entry name="TeaPacket" idname="teapacket" service="GitHub" url="https://github.com/MysticTortoise/TeaPacketC">
+                <p class="work-info">
+                    2024-Ongoing
+                    <br>
+                    Tools Used: C, C++, Objective C, CMake, Python
+                </p>
+                
+                <p>
+                TeaPacket is a lightweight abstraction library that sits between your code and your target platform. 
+                The engine is built modularly, with swappable "modules" that allow you to target different APIs for different platforms. 
+                </p>
+                <p>
+                Use DirectX APIs on Windows, Cocoa APIs on MacOS, and open-source homebrew toolchains on consoles, 
+                or mix and match OpenGL, DirectX, and other APIs for the features you prefer.
+                </p>
+                <p>
+                TeaPacket uses as few dependencies as possible with as little overhead as possible. 
+                No nonsense, minimal limitations. TeaPacket puts you in control.
+                </p>
+
+                <h3>Features</h3>
+                <ul>
+                    <li>Modularity makes adding platforms a breeze.</li>
+                    <li>Minimal API puts you in control of the hardware.</li>
+                    <li>Optional asset preprocessing and other scripts to make pacakging easier.</li>
+                </ul>
+
+                <h3>Support Platforms</h3>
+                <ul>
+                    <li>Windows via both Win32 and DirectX APIs</li>
+                    <li>MacOS via Cocoa and OpenGL</li>
+                    <li>Wii U via WUT</li>
+                    <li>More to come!</li>
+                </ul>
+
+                <h3>Supported Languages</h3>
+                <ul>
+                    <li>C (Natively)</li>
+                    <li>C++ (Natively + a work-in-progress wrapper)</li>
+                    <li>More to come!</li>
+                </ul>
+
+            </works-project-entry>
+            <works-project-entry name="Five Nights at Freddy's: Wii U" idname="fnafwiiu" service="GameJolt" url="https://gamejolt.com/games/fnafwiiu/904729">
+                <p class="work-info">
+                    June-August 2024
+                    <br>
+                    Tools Used: Unity, C#, Java (packaging toolchain)
+                </p>
+                
+                <p>
+                    An accurate recreation of Five Nights at Freddy's 1 and 2 on Wii U! 
+                    Created because no such official port exists, yet the hardware was a perfect match for the game's mechanics.
+                </p>
+                <p>
+                    The port was developed in about a week and a half using an outdated yet official copy of the Unity game engine.
+                    All assets were sourced from the original game, but all code and functionality was entirely remade from the ground-up.
+                    Later updates added additional features not present in the original PC release alongside bugfixes and gameplay adjustments to better suit the new control scheme.
+                </p>
+                <p>
+                    This project has been featured in several YouTube videos by content creators!
+                </p>
+
+                <div style="display: inline-flex; gap: 2rem; justify-content: center; width: 100%; padding-bottom: 1rem;">
+                    <grad-button-svgicon icon="/icons/youtube.svg" url="https://youtu.be/T4U4w6RPcbk">Mikeonut's Video</grad-button-svgicon>
+                    <grad-button-svgicon icon="/icons/youtube.svg" url="https://youtu.be/u9IjeBJ4Omw?t=645">Bigsleeter's Video</grad-button-svgicon>
+                </div>
+
+                <h3>Features</h3>
+                <ul>
+                    <li>Nearly 1-to-1 recreation of the first 2 games in a new engine + platform.</li>
+                    <li>Adapted mechanics and gameplay to accomodate the additional control schemes.</li>
+                    <li>Utilizes the Wii U Gamepad to view cameras.</li>
+                    <li>Optional Gyro controls for turning on/off cameras.</li>
+                    <li>Optional Wii Remote controls used to manipulate the Office.</li>
+                </ul>
+            </works-project-entry>
+    {% endrenderTemplate %}
+</div>
+
+{% endblock %}

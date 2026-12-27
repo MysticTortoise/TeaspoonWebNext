@@ -1,0 +1,11 @@
+<div :class="`works-entry-member ${extraclasses}`">
+    <img :src="`/images/thumb/${idname}.webp`">
+    <div>
+        <h2 @text="name"></h2>
+        <div class="works-desc">
+        <slot></slot>
+        </div>
+
+        <view-product-on-button :name="service" :url="url"> </view-product-on-button>
+    </div>
+</div>
