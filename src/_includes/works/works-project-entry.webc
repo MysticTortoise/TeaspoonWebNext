@@ -3,9 +3,44 @@
     <div>
         <h2 @text="name"></h2>
         <div class="works-desc">
-        <slot></slot>
+            <slot></slot>
+
+            <h3>Our Roles</h3>
+            <div class="works-role-both-div">
+                <div class="works-role-main works-role-right">
+                    <div class="works-role-header">
+                        <div class="works-role-icon">
+                            <img src="/images/kevin.png">
+                        </div>
+                        <p>Kevin</p>
+                    </div>
+
+                    <div class="works-roles-list">
+                        <slot name="roles-kevin"></slot>
+                    </div>
+                </div>
+
+                <div class="works-role-main works-role-left">
+                    <div class="works-role-header">
+                        <div class="works-role-icon">
+                            <img src="/images/flynn.png">
+                        </div>
+                        <p>Flynn</p>
+                    </div>
+
+                    <div class="works-roles-list">
+                        <slot name="roles-flynn"></slot>
+                    </div>
+                </div>
+            </div>
         </div>
 
-        <view-product-on-button :name="service" :url="url"> </view-product-on-button>
+        
+
+        <div class="center-content">
+            <view-product-on-button :name="service" :url="url"> </view-product-on-button>
+        </div>
+
+        
     </div>
 </div>
