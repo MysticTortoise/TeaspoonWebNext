@@ -11,7 +11,7 @@
     <p id="mottocaption" >A small studio making software,</p>
 
     <div class="div_people_box">
-        {% renderTemplate "webc" %}
+        {% renderTemplate "webc" %} 
             <index-people-box name='Kevin "Eli" Tessier' username="MysticTortoise" idname="kevin"></index-people-box>
             <index-people-box name="Flynn Powers" username="Mewmie" idname="flynn"></index-people-box>
         {% endrenderTemplate %}
@@ -31,10 +31,10 @@
 <h1>Our Products</h1>
 <div class="page-content-width">
     {% renderTemplate "webc" %}
-            <index-game-box name="TeaPacket" idname="teapacket">
+            <index-game-box name="TeaPacket" idname="teapacket" service="GitHub" url="https://github.com/MysticTortoise/TeaPacketC">
                 Teaspoon Studio's premier product. A modular multiplatform API for creating software, with a focus on portability, expandability, and simplicity, in that order. Served in C and C++ flavours.
             </index-game-box>
-            <index-game-box name="Five Nights at Freddy's: Wii U" idname="fnafwiiu">
+            <index-game-box name="Five Nights at Freddy's: Wii U" idname="fnafwiiu" service="GameJolt" url="https://gamejolt.com/games/fnafwiiu/904729">
                 An unofficial, ground-up recreation of the first two Five Nights at Freddy's games with additional features, ported and designed to take advantage of the Wii U's features.
             </index-game-box>
     {% endrenderTemplate %}

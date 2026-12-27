@@ -1,0 +1,8 @@
+    <div class="view-product-on-button">
+        <a :href="url">
+            <template @raw="svgcontent(`/links/${name.toLowerCase()}.svg`)" webc:nokeep></template>
+            <div>
+                View on <template @text="name" webc:nokeep></template>
+            </div>
+        </a>
+    </div>

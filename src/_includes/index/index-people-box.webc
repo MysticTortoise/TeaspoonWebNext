@@ -5,8 +5,8 @@
         <template @text="`@${username}`" webc:nokeep></template>
     </div>
     <div class="div_people_box_member_image_wrap">
-        <a :href="`us/${idname}`">
-            <img class="div_people_box_member_image" :src="`images/${idname}.png`" :alt="name" :aria-label="name">
+        <a :href="`about-us/${idname}`">
+            <img class="div_people_box_member_image" :src="`/images/${idname}.png`" :alt="name" :aria-label="name">
         </a>
     </div>
 </div>

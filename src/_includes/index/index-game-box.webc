@@ -3,5 +3,7 @@
     <div>
         <h2 @text="name"></h2>
         <p><slot></slot></p>
+
+        <view-product-on-button :name="service" :url="url"> </view-product-on-button>
     </div>
 </div>
