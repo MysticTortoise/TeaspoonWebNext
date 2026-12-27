@@ -1,6 +1,6 @@
 import fs from "node:fs";
 
-import { EleventyRenderPlugin } from "@11ty/eleventy";
+import { EleventyRenderPlugin, HtmlBasePlugin } from "@11ty/eleventy";
 import pluginWebc from "@11ty/eleventy-plugin-webc";
 
 export default function (eleventyConfig) {
@@ -13,6 +13,7 @@ export default function (eleventyConfig) {
     eleventyConfig.addPassthroughCopy("fonts");
 
 	eleventyConfig.addPlugin(EleventyRenderPlugin);
+	eleventyConfig.addPlugin(HtmlBasePlugin);
 	eleventyConfig.addPlugin(pluginWebc, {
 		components: "_includes/**/*.webc"
 	})
@@ -26,3 +27,6 @@ export default function (eleventyConfig) {
 	/* END OF CODE ASSISTED BY AI */
 };
 
+export const config = {
+  pathPrefix: "/TeaspoonWebNext/",
+};
