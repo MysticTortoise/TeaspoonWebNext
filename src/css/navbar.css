@@ -1,11 +1,11 @@
-#bodycontent::before {
-    content: "";
-    min-height: 150px;
-    display: inline-block;
-}
-
 body {
     --navbar-height: 9rem;
+}
+
+#bodycontent::before {
+    content: "";
+    min-height: var(--navbar-height);
+    display: inline-block;
 }
 
 #navbar {

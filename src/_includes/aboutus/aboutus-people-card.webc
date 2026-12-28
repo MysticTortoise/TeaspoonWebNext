@@ -1,0 +1,11 @@
+<div :class="`rounded-card-large page-content-width about-people-card ${extraclasses}`">
+    <div class="about-card-header">
+        <img class="about-card-icon" :src="`/images/${idname}.png`">
+        <h2 @text="name"></h2>
+        <grad-button :url="`/about-us/${idname}`">View My Page</grad-button>
+    </div>
+    <div>
+        <p><slot></slot></p>
+
+    </div>
+</div>

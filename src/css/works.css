@@ -1,11 +1,4 @@
 .works-entry-member{
-    --game-box-corner-rad: 3rem;
-
-    background-color: var(--color-fill-dark-overlay);
-    padding: 2rem;
-    margin: 1rem;
-    border-radius: var(--game-box-corner-rad);
-
     display: flex;
     gap: 3rem;
 }
@@ -20,7 +13,7 @@
 
 .works-entry-member > img{
     aspect-ratio: calc(16.0/9.0);
-    border-radius: var(--game-box-corner-rad);
+    border-radius: 3rem;
 }
 
 .works-entry-member > div{

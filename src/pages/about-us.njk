@@ -1,0 +1,53 @@
+---
+pagetitle: About Us
+---
+
+{% extends "base.njk" %}
+
+{% block header %}
+<link rel="stylesheet" href="/css/about-us.css">
+{% endblock %}
+
+{% block content %}
+<h1>About Us</h1>
+
+<div class="page-content-width center-text" >
+    <p>
+        Teaspoon Studios is an independent duo of game developers and software engineers making things.
+        Games, applications, libraries, it doesn't matter. We like to create what we wish existed.
+    </p>
+
+    <p>
+        Our released works consist primarily of ports and porting-related software.
+        We like treating consoles as unique, individual products, 
+        and utilizing each one's hardware to the best of our ability is our specialty. 
+    </p>
+</div>
+
+<h1>Meet the Team</h1>
+
+{% renderTemplate "webc" %}
+<aboutus-people-card name='Kevin "Eli" Tessier (@MysticTortoise)' idname="kevin">
+    Hi! I'm Eli, lead programmer and co-founder of Teaspoon Studios. I do most of the programming work - in fact, I made this website myself!
+    I like learning new things constantly, and every challenge is an excuse to learn something new. I also have an affinity for my childhood console,
+    the Wii U, which is what spawned both FNAF Wii U and later TeaPacket!
+</aboutus-people-card>
+
+<aboutus-people-card name='Flynn Powers (@Mewmie)' idname="flynn">
+    im STUPID!!!
+</aboutus-people-card>
+
+
+{% endrenderTemplate %}
+
+<h1>AI Disclosure</h1>
+<div class="page-content-width center-text" >
+    <p>
+        Any products created by Teaspoon Studios do not contain the output of Generative AI.
+        We use AI as a tool for research and debugging, but not for creating.
+        All creations made by Teaspoon Studios are 100% human crafted with love and care.
+    </p>
+</div>
+
+
+{% endblock %}

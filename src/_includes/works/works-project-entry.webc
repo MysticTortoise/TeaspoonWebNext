@@ -1,4 +1,4 @@
-<div :class="`works-entry-member ${extraclasses}`">
+<div :class="`works-entry-member rounded-card-large  ${extraclasses}`">
     <img :src="`/images/thumb/${idname}.webp`">
     <div>
         <h2 @text="name"></h2>

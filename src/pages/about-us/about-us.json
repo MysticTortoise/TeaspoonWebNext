@@ -1,0 +1,3 @@
+{
+  "permalink": "/about-us/{{ page.fileSlug }}/index.html"
+}
