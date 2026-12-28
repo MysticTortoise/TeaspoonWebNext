@@ -1,11 +1,11 @@
 <div :class="`works-entry-member rounded-card-large  ${extraclasses}`">
     <img :src="`/images/thumb/${idname}.webp`">
     <div>
-        <h2 @text="name"></h2>
+        <h2 @text="name" class="lined-header"></h2>
         <div class="works-desc">
             <slot></slot>
 
-            <h3>Our Roles</h3>
+            <h3 class="lined-header">Our Roles</h3>
             <div class="works-role-both-div">
                 <div class="works-role-main works-role-right">
                     <div class="works-role-header">

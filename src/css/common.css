@@ -176,3 +176,10 @@ h1 {
     margin: 1rem;
     border-radius: 3rem;
 }
+
+.lined-header {
+    margin: 0;
+    width: 100%;
+
+    border-bottom: 1px solid var(--color-accent);
+}

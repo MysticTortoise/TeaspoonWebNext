@@ -1,7 +1,7 @@
 <div :class="`div-game-box-member rounded-card-large ${extraclasses}`">
     <img :src="`images/thumb/${idname}.webp`">
     <div>
-        <h2 @text="name"></h2>
+        <h2 @text="name" class="lined-header"></h2>
         <p><slot></slot></p>
 
         <view-product-on-button :name="service" :url="url"> </view-product-on-button>
