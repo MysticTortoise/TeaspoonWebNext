@@ -1,0 +1,54 @@
+.aboutme-skills-menu {
+    display: grid;
+    grid-template-columns: auto auto;
+
+    border: 2px solid var(--color-accent);
+    border-radius: 2rem;
+
+    gap: 2rem;
+    padding: 2rem;
+}
+
+.aboutme-skills-menu > h2{
+    grid-column: 1 / -1;
+    font-size: 4rem;
+    margin: 0;
+    padding-bottom: 1rem;
+}
+
+.aboutme-skills-block {
+    --skills-block-border-rad: 2rem;
+
+    border: 1px solid var(--color-accent);
+    border-radius: var(--skills-block-border-rad);
+    padding: var(--skills-block-border-rad);
+
+    h3 {
+        text-align: center;
+    }
+}
+
+/* content div */
+.aboutme-skills-block > div {
+
+}
+
+/* entry div */
+.aboutme-skills-block > div > div {
+    width: 100%;
+
+    display: flex;
+    justify-content: space-between;
+}
+
+/* filler space*/
+.aboutme-skills-block > div > div > div{
+    flex-grow: 1;
+    border-bottom: 0.175rem dotted var(--color-accent);
+    margin-bottom: 5px;
+}
+
+/* text in entry */
+.aboutme-skills-block > div > div > p{
+    margin: 0;
+}
