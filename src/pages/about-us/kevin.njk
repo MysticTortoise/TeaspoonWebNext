@@ -13,34 +13,61 @@ username: MysticTortoise
     the Wii U, which is what spawned both FNAF Wii U and later TeaPacket!
 </p>
 
-<p>
-    
-</p>
-<div class="aboutme-skills-menu">
-    <h2 class="center-text lined-header">My Experience</h2>
-    
-    <div class="aboutme-skills-block">
-        <h3>Programming Languages</h3>
 
-        <div>
-            <div>
-                <p>C++</p>
-                <div></div>
-                <p>$10.00</p>
-            </div>
-        </div>
-    </div>
+{% renderTemplate "webc" %}
 
-    <div class="aboutme-skills-block">
-        <h3>Programming Languages</h3>
+<aboutme-skills-menu :groups='[
+    [
+        {
+            "name":"Programming Languages",
+            "entries":[
+                ["C++", 2],
+                ["C#", 2],
+                ["C", 2],
+                ["Python", 2],
+                ["Lua", 2],
+                ["GLSL", 1],
+                ["HLSL", 1],
+                ["Java", 1],
+                ["GDScript", 1],
+                ["Objective C", 1],
+                ["HTML", 1],
+                ["CSS", 1],
+                ["Javascript", 1],
+                ["Bash/Batch", 1],
+                ["Visual Basic for Applications in Office", 1],
+                ["SQL", 0],
+                ["Rust", 0],
+            ]
+        },
+    ],
+    [
+        {
+            "name":"Game Engines",
+            "entries":[
+                ["Unity", 2],
+                ["Unreal", 1],
+                ["Godot", 1],
+                ["Gamemaker", 0],
+            ]
+        },
+        {
+            "name":"Other Software",
+            "entries":[
+                ["Visual Studio Code", 2],
+                ["Jetbrains Suite", 2],
+                ["Blender", 2],
 
-        <div>
-            <div>
-                <p>C++</p>
-                <div></div>
-                <p>$10.00</p>
-            </div>
-        </div>
-    </div>
-</div>
+
+                ["Maya", 1],
+                ["3D Studio Max", 1],
+                ["Substance Painter", 1],
+                ["Adobe Photoshop", 1],
+                ["Adobe Illustrator", 1],
+            ]
+        },
+    ],
+]'
+></aboutme-skills-menu>
+{% endrenderTemplate %}
 {% endblock %}

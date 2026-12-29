@@ -1,0 +1,19 @@
+<div class="aboutme-skills-menu">
+    <h2 class="center-text lined-header">My Experience</h2>
+
+    
+    <div>
+        <div webc:for="(id, track) in groups">
+            <div webc:for="(id, group) in track" class="aboutme-skills-block">
+                <h3 @text="group.name"></h3>
+                <div>
+                    <div webc:for="(id, entry) in group.entries">
+                        <p @text="entry[0]"></p>
+                        <div></div>
+                        <p @text="entry[1]"></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

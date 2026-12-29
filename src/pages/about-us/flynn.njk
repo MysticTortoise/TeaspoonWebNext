@@ -1,0 +1,55 @@
+---
+pagetitle: About Flynn
+fullname: Flynn Powers
+username: Mewmie
+---
+
+{% extends "aboutus/aboutme-page.njk" %}
+
+{% block desc %}
+<p>
+    Hi! I'm Flynn, and I'M smart
+</p>
+
+
+{% renderTemplate "webc" %}
+
+<aboutme-skills-menu :groups='[
+    [
+        {
+            "name":"Random Ass Sciencies",
+            "entries":[
+                ["Quantum Physics", 2],
+            ]
+        },
+    ],
+    [
+        {
+            "name":"Game Engines",
+            "entries":[
+                ["Unity", 2],
+                ["Unreal", 1],
+                ["Godot", 1],
+                ["Gamemaker", 0],
+            ]
+        },
+        {
+            "name":"Other Software",
+            "entries":[
+                ["Visual Studio Code", 2],
+                ["Jetbrains Suite", 2],
+                ["Blender", 2],
+
+
+                ["Maya", 1],
+                ["3D Studio Max", 1],
+                ["Substance Painter", 1],
+                ["Adobe Photoshop", 1],
+                ["Adobe Illustrator", 1],
+            ]
+        },
+    ],
+]'
+></aboutme-skills-menu>
+{% endrenderTemplate %}
+{% endblock %}

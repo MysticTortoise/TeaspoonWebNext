@@ -1,5 +1,5 @@
 {
     "files.associations": {
-    "*.njk": "html"
-  }
+      "*.njk": "html"
+    }
 }
