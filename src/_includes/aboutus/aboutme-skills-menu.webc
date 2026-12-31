@@ -10,7 +10,7 @@
                     <div webc:for="(id, entry) in group.entries">
                         <p @text="entry[0]"></p>
                         <div></div>
-                        <p @text="entry[1]"></p>
+                        <template  @raw="entry[1] != 0 ? svgcontent(`custom/exp_${entry[1]}.svg`) : '<svg></svg>'" webc:nokeep></template>
                     </div>
                 </div>
             </div>

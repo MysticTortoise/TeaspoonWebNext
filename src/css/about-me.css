@@ -68,6 +68,18 @@
     margin-bottom: 5px;
 }
 
+/* filler space*/
+.aboutme-skills-block > div > div > svg{
+    --icon-size: 1.5em;
+
+    height: var(--icon-size);
+    width: var(--icon-size);
+
+    align-self: flex-end;
+    
+    margin-left: 0rem;
+}
+
 /* text in entry */
 .aboutme-skills-block > div > div > p{
     margin: 0;

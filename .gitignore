@@ -158,3 +158,5 @@ vite.config.ts.timestamp-*
 
 build
 _site
+
+**/.DS_Store
